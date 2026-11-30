@@ -6,38 +6,48 @@
   },
   {
     "A": "Anirudh Ravichander",
-    "B": "2014",
+    "B": "1579",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
   },
   {
-    "A": "Diljit Dosanjh",
-    "B": "486",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
-  },
-  {
-    "A": "John Mayer",
-    "B": "228",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
+    "A": "Amit Trivedi",
+    "B": "482",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
   },
   {
     "A": "Paraforce",
-    "B": "61",
+    "B": "390",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
   },
   {
+    "A": "John Mayer",
+    "B": "274",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
+  },
+  {
+    "A": "Sidhu Moose Wala",
+    "B": "225",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=S+M"
+  },
+  {
     "A": "Arijit Singh",
-    "B": "39",
+    "B": "198",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
+  },
+  {
+    "A": "Harshavardhan Rameshwar",
+    "B": "32",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+  },
+  {
+    "A": "Yo Yo Honey Singh",
+    "B": "26",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
   },
   {
     "A": "Achint",
     "B": "0",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A"
-  },
-  {
-    "A": "Amit Trivedi",
-    "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
   },
   {
     "A": "Ankit Tiwari",
@@ -50,18 +60,8 @@
     "C": "https://placehold.co/300x300/1d4436/69e091?text=D"
   },
   {
-    "A": "Harshavardhan Rameshwar",
+    "A": "Diljit Dosanjh",
     "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
-  },
-  {
-    "A": "Sidhu Moose Wala",
-    "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=S+M"
-  },
-  {
-    "A": "Yo Yo Honey Singh",
-    "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
   }
 ]
