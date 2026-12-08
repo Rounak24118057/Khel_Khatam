@@ -6,28 +6,33 @@
   },
   {
     "A": "Anirudh Ravichander",
-    "B": "960",
+    "B": "1102",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
   },
   {
+    "A": "Harshavardhan Rameshwar",
+    "B": "243",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+  },
+  {
     "A": "John Mayer",
-    "B": "403",
+    "B": "98",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
   },
   {
-    "A": "Diljit Dosanjh",
-    "B": "243",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
+    "A": "Amit Trivedi",
+    "B": "73",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
   },
   {
-    "A": "Paraforce",
-    "B": "69",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
+    "A": "Arijit Singh",
+    "B": "67",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
   },
   {
-    "A": "Yo Yo Honey Singh",
-    "B": "37",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
+    "A": "Sidhu Moose Wala",
+    "B": "49",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=S+M"
   },
   {
     "A": "Achint",
@@ -35,19 +40,9 @@
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A"
   },
   {
-    "A": "Amit Trivedi",
-    "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
-  },
-  {
     "A": "Ankit Tiwari",
     "B": "0",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
-  },
-  {
-    "A": "Arijit Singh",
-    "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
   },
   {
     "A": "Deva",
@@ -55,13 +50,18 @@
     "C": "https://placehold.co/300x300/1d4436/69e091?text=D"
   },
   {
-    "A": "Harshavardhan Rameshwar",
+    "A": "Diljit Dosanjh",
     "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
   },
   {
-    "A": "Sidhu Moose Wala",
+    "A": "Paraforce",
     "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=S+M"
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
+  },
+  {
+    "A": "Yo Yo Honey Singh",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
   }
 ]
