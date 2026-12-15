@@ -5,49 +5,44 @@
     "C": "Image_Url"
   },
   {
-    "A": "Anirudh Ravichander",
-    "B": "1182",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
-  },
-  {
     "A": "Amit Trivedi",
-    "B": "563",
+    "B": "429",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
-  },
-  {
-    "A": "Yo Yo Honey Singh",
-    "B": "202",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
-  },
-  {
-    "A": "John Mayer",
-    "B": "186",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
-  },
-  {
-    "A": "Arijit Singh",
-    "B": "126",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
-  },
-  {
-    "A": "Harshavardhan Rameshwar",
-    "B": "108",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
-  },
-  {
-    "A": "Paraforce",
-    "B": "62",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
   },
   {
     "A": "Achint",
-    "B": "0",
+    "B": "390",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A"
   },
   {
+    "A": "Yo Yo Honey Singh",
+    "B": "331",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=Y+Y"
+  },
+  {
+    "A": "Anirudh Ravichander",
+    "B": "272",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
+  },
+  {
+    "A": "John Mayer",
+    "B": "215",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
+  },
+  {
+    "A": "Harshavardhan Rameshwar",
+    "B": "195",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+  },
+  {
     "A": "Ankit Tiwari",
-    "B": "0",
+    "B": "49",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
+  },
+  {
+    "A": "Arijit Singh",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
   },
   {
     "A": "Deva",
@@ -58,6 +53,11 @@
     "A": "Diljit Dosanjh",
     "B": "0",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
+  },
+  {
+    "A": "Paraforce",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
   },
   {
     "A": "Sidhu Moose Wala",
