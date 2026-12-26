@@ -5,29 +5,24 @@
     "C": "Image_Url"
   },
   {
-    "A": "Paraforce",
-    "B": "262",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
-  },
-  {
-    "A": "Diljit Dosanjh",
-    "B": "213",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
-  },
-  {
-    "A": "John Mayer",
-    "B": "163",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
-  },
-  {
     "A": "Anirudh Ravichander",
-    "B": "106",
+    "B": "497",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
   },
   {
-    "A": "Arijit Singh",
-    "B": "47",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
+    "A": "Harshavardhan Rameshwar",
+    "B": "310",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+  },
+  {
+    "A": "John Mayer",
+    "B": "138",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
+  },
+  {
+    "A": "Paraforce",
+    "B": "76",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
   },
   {
     "A": "Achint",
@@ -45,14 +40,19 @@
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
   },
   {
+    "A": "Arijit Singh",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
+  },
+  {
     "A": "Deva",
     "B": "0",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=D"
   },
   {
-    "A": "Harshavardhan Rameshwar",
+    "A": "Diljit Dosanjh",
     "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
   },
   {
     "A": "Sidhu Moose Wala",
