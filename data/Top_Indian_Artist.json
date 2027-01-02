@@ -6,33 +6,23 @@
   },
   {
     "A": "Anirudh Ravichander",
-    "B": "360",
+    "B": "1205",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+R"
   },
   {
     "A": "Amit Trivedi",
-    "B": "299",
+    "B": "225",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+T"
   },
   {
-    "A": "Diljit Dosanjh",
-    "B": "234",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
-  },
-  {
-    "A": "Harshavardhan Rameshwar",
-    "B": "194",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
-  },
-  {
     "A": "John Mayer",
-    "B": "108",
+    "B": "220",
     "C": "https://placehold.co/300x300/1d4436/69e091?text=J+M"
   },
   {
-    "A": "Paraforce",
-    "B": "67",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
+    "A": "Deva",
+    "B": "37",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=D"
   },
   {
     "A": "Achint",
@@ -50,9 +40,19 @@
     "C": "https://placehold.co/300x300/1d4436/69e091?text=A+S"
   },
   {
-    "A": "Deva",
+    "A": "Diljit Dosanjh",
     "B": "0",
-    "C": "https://placehold.co/300x300/1d4436/69e091?text=D"
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=D+D"
+  },
+  {
+    "A": "Harshavardhan Rameshwar",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=H+R"
+  },
+  {
+    "A": "Paraforce",
+    "B": "0",
+    "C": "https://placehold.co/300x300/1d4436/69e091?text=P"
   },
   {
     "A": "Sidhu Moose Wala",
